@@ -1,0 +1,28 @@
+* {
+    font-size: 30px;
+    font-weight: 500;
+}
+
+
+h2 {
+    color: blue;
+}
+
+
+
+
+
+.myclass {
+    color: darkorange;
+}
+
+
+#myid {
+    color: mediumpurple;
+}
+
+
+
+p {
+    color: maroon;
+}
